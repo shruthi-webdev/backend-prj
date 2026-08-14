@@ -1,0 +1,10 @@
+
+##request change
+POST http://localhost:7807/data
+Content-Type: application/json
+
+{
+    "name":"shruthi",
+    "value":"test"
+}
+
